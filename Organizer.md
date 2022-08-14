@@ -15,9 +15,27 @@ Tasks:
 
 **What was done:**
 
+Removed pep mistakes
+
 **Current issues:**
 
+Question about # and space after it
+
+Understand how to create new windows, can they be created inside of self?
+
+How to temporarily exclude code when a dependancy is broken?
+
+Read about class documentation
+
+What notation is used for class member functions? Camel case?
+
 **Next-day plan:**
+
+Answer the questions above
+
+Add translation
+
+Translate README to English
 
 #### Day 2
 
